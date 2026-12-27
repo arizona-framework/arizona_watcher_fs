@@ -97,9 +97,8 @@ I also accept coffees ☕
 
 ## Contributing
 
-Contributions are welcome! Run `rebar3 precommit` before opening a pull request: it checks
-formatting, runs xref, hank, dialyzer, and the docs build, and runs the tests with a 100% coverage
-gate. The integration tests watch a real directory, so on Linux they need `inotifywait`.
+Contributions are welcome! Please see [CONTRIBUTING.md](https://github.com/arizona-framework/arizona_watcher_fs/blob/main/CONTRIBUTING.md) for development setup,
+testing guidelines, and contribution workflow.
 
 ## License
 
