@@ -1,12 +1,11 @@
 {"1.2.0",
-[{<<"arizona">>,
-  {git,"https://github.com/arizona-framework/arizona.git",
-       {ref,"15bc87f631905dc96f7e049c6c8784a412989680"}},
-  0},
+[{<<"arizona">>,{pkg,<<"arizona">>,<<"0.5.0">>},0},
  {<<"fs">>,{pkg,<<"fs">>,<<"11.4.1">>},0}]}.
 [
 {pkg_hash,[
+ {<<"arizona">>, <<"9990B1287AEC622C3899A2DC964793B3321830F16C44DF2747255AC89A62D6C2">>},
  {<<"fs">>, <<"11FB3153BB2E1DE851B8263BB5698D526894853C73A525EBEB5E69108B2D25CD">>}]},
 {pkg_hash_ext,[
+ {<<"arizona">>, <<"11E46B72D5F26D2257838C6460A86BBCC276F4E0CFF3D45BAED4416203859361">>},
  {<<"fs">>, <<"DD00A61D89EAC01D16D3FC51D5B0EB5F0722EF8E3C1A3A547CD086957F3260A9">>}]}
 ].
