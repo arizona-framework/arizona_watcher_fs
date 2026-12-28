@@ -16,12 +16,12 @@ Add it to a dev-only profile in your `rebar.config`, so a production release nev
 ```erlang
 {profiles, [
     {dev, [
-        {deps, [arizona_watcher_fs]}
+        {deps, [{arizona_watcher_fs, "0.2.0"}]}
     ]}
 ]}.
 ```
 
-It needs Arizona 0.4 or newer, the first release with the `arizona_watcher` behaviour. On Linux,
+It needs Arizona 0.5 and Erlang/OTP 28 or newer. On Linux,
 `fs` needs `inotifywait` (the `inotify-tools` package).
 
 ## Usage
@@ -67,7 +67,7 @@ started:
 ```erlang
 {profiles, [
     {dev, [
-        {deps, [arizona_watcher_fs]},
+        {deps, [{arizona_watcher_fs, "0.2.0"}]},
         {relx, [{release, {my_app, "0.1.0"}, [my_app, {arizona_watcher_fs, load}, {fs, load}]}]}
     ]}
 ]}.
