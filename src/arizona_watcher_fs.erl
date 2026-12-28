@@ -8,7 +8,7 @@ Add the package to a dev-only rebar3 profile and name it in the arizona
 
 ```erlang
 %% rebar.config
-{profiles, [{dev, [{deps, [arizona_watcher_fs]}]}]}.
+{profiles, [{dev, [{deps, [{arizona_watcher_fs, "0.2.0"}]}]}]}.
 
 %% config/dev.config
 {arizona, [
