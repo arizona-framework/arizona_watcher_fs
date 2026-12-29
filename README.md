@@ -21,7 +21,7 @@ Add it to a dev-only profile in your `rebar.config`, so a production release nev
 ]}.
 ```
 
-It needs Arizona 0.5 and Erlang/OTP 28 or newer. On Linux,
+It needs Arizona 0.6 and Erlang/OTP 28 or newer. On Linux,
 `fs` needs `inotifywait` (the `inotify-tools` package).
 
 ## Usage
